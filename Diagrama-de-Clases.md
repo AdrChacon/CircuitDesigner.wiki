@@ -1,1 +1,1 @@
-.
+![alt text](https://github.com/AdrChacon/CircuitDesigner/blob/master/Wiki/CircuitDesignerClassDiagram.png "Diagrama de Clases")
