@@ -1,3 +1,8 @@
+Problema: Complicaciones al intentar mover una compuerta en la interfaz gráfica  
+Descripción: Al añadir una compuerta al área de trabajo e intentar moverla, la compuerta parpadea de un lugar a otro mientras se mueve.
+Progreso: Se cambió la forma en que se actualiza la posición de la compuerta y la imagen dejó de parpadeas, sin embargo ahora cuando se intenta mover, la imagen se posiciona en un lugar incorrecto
+
+
 >Problema: Intentar añadir una nodo a la lista que representa el circuito por medio de la interfaz causa error.  
 Descripción del problema: Cuando se crea una compuerta, se supone que se añada inmediatamente a la lista que representa el circuito actual, sin embargo cuando se intenta hacer esto, ocurre una excepción (NullPointerException).  
 Solución: La lista que representa el circuito nunca se inicializaba
