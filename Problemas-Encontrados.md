@@ -1,5 +1,6 @@
 **Problema**: Intentar guardar un circuito en una compuerta ocasiona que el programa deje de responder...  
 Descripción: Luego de crear un circuito, al hacer click en el botón para guardarlo en una compuerta personalizada hace que el programa deje de responder, la única opción en este momento es cerrarlo.  
+Progreso: Se intentó cambiar la forma en que se guardan las compuertas, no hay cambio, el programa sigue congelándose cuando se intenta guardar un circuito en una compuerta.
 
 >**Problema**: Intentar eliminar una compuerta conectada de la interfaz gráfica causa error (NullPointer)  
 Descripción: Si se añaden 2 compuertas al circuito y se intenta eliminar la primera que se agregó, ocurre un error, sin embargo si se intentan eliminar en orden, es posible eliminar ambas.  
