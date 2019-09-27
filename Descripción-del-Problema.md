@@ -1,1 +1,1 @@
-Welcome to the CircuitDesigner wiki!
+Se debe crear una aplicación desktop que permita crear diagramas lógicos a partir de compuertas lógicas, para representar el circuito en memoria se deben utilizar listas enlazadas.
