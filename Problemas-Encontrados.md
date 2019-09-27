@@ -1,3 +1,6 @@
+**Problema**: Intentar guardar un circuito en una compuerta ocasiona que el programa deje de responder...  
+Descripción: Luego de crear un circuito, al hacer click en el botón para guardarlo en una compuerta personalizada hace que el programa deje de responder, la única opción en este momento es cerrarlo.  
+
 >**Problema**: Intentar eliminar una compuerta conectada de la interfaz gráfica causa error (NullPointer)  
 Descripción: Si se añaden 2 compuertas al circuito y se intenta eliminar la primera que se agregó, ocurre un error, sin embargo si se intentan eliminar en orden, es posible eliminar ambas.  
 Solución: El método que maneja la eliminación del una compuerta de sus observadores tenía un error, el el primer bucle for debía eliminar referencias a sí mismo en la lista de inputs de cada elemento de la lista de sus outputs, pero intentaba eliminarse a sí mismo en la lista de outputs de cada elemento de la lista de sus outputs...
