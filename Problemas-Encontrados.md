@@ -10,7 +10,7 @@ Solución: El método que maneja la eliminación del una compuerta de sus observ
 
 ***
 
->**Problema**: Complicaciones al intentar mover una compuerta en la interfaz gráfica
+>**Problema**: Complicaciones al intentar mover una compuerta en la interfaz gráfica  
 Descripción: Al añadir una compuerta al área de trabajo e intentar moverla, la compuerta parpadea de un lugar a otro mientras se mueve.
 Progreso: Se cambió la forma en que se actualiza la posición de la compuerta y la imagen dejó de parpadeas, sin embargo ahora cuando se intenta mover, la imagen se posiciona en un lugar incorrecto.  
 Solución: La forma en que se actualizaba la posición de la imagen era incorrecta.
