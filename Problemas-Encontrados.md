@@ -1,3 +1,7 @@
+>**Problema**: Intentar eliminar una compuerta conectada de la interfaz gráfica causa error (NullPointer)  
+Descripción: Si se añaden 2 compuertas al circuito y se intenta eliminar la primera que se agregó, ocurre un error, sin embargo si se intentan eliminar en orden, es posible eliminar ambas.  
+Solución: El método que maneja la eliminación del una compuerta de sus observadores tenía un error, el el primer bucle for debía eliminar referencias a sí mismo en la lista de inputs de cada elemento de la lista de sus outputs, pero intentaba eliminarse a sí mismo en la lista de outputs de cada elemento de la lista de sus outputs...
+
 >**Problema**: Complicaciones al intentar mover una compuerta en la interfaz gráfica
 Descripción: Al añadir una compuerta al área de trabajo e intentar moverla, la compuerta parpadea de un lugar a otro mientras se mueve.
 Progreso: Se cambió la forma en que se actualiza la posición de la compuerta y la imagen dejó de parpadeas, sin embargo ahora cuando se intenta mover, la imagen se posiciona en un lugar incorrecto.  
